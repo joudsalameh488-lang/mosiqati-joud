@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر موسيقاتي - تواصل معنا</title>
+    <link rel="icon" href="/قبل التحسين/الصور/MOSIQATI.png">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* تنسيق بسيط لنموذج التواصل للحفاظ على الترتيب المبدئي */
+        .contact-form {
+            max-width: 500px;
+            margin: 20px auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            text-align: right;
+        }
+        .form-group label {
+            font-weight: bold;
+            color: #6b1222;
+        }
+        .form-group input, .form-group select, .form-group textarea {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 14px;
+        }
+        .form-group textarea {
+            resize: vertical;
+            height: 120px;
+        }
+        /* تنسيق زر الإرسال باللون البرجندي الموحد للهوية */
+        .submit-btn {
+            background-color: #6b1222;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .submit-btn:hover {
+            background-color: #4a0b16;
+        }
+    </style>
+</head>
+<body>
+    <div class="accessibility-bar">
+        <span>أدوات الوصول والمظهر:</span>
+        <div class="btn-group">
+            <button onclick="document.body.classList.toggle('dark-mode-active')">التبديل للوضع الداكن/الفاتح 🌙</button>
+            
+            <button onclick="document.body.style.zoom='150%'">تكبير الخط +</button>
+            <button onclick="document.body.style.zoom='100%'">الحجم الطبيعي ↺</button>
+        </div>
+    </div>
+
+    <header>
+        <h1>متجر موسيقاتي (MOSIQATI)</h1>
+        <p>يسعدنا تواصلكم معنا لطلب الآلات الموسيقية أو الاستفسار</p>
+    </header>
+
+    <nav>
+        <a href="index.html"><img src="/قبل التحسين/الصور/home.png" alt="الرئيسية" class="nav-icon"> الرئيسية</a>
+        <a href="shop.html"><img src="/قبل التحسين/الصور/shop.png" alt="المتجر" class="nav-icon"> المتجر</a>
+        <a href="gifts.html"><img src="/قبل التحسين/الصور/gifts-.png" alt="الهدايا" class="nav-icon"> الهدايا</a>
+        <a href="offers.html"><img src="/قبل التحسين/الصور/ofers.png" alt="العروض" class="nav-icon"> العروض الخاصة</a>
+        <a href="about.html"><img src="/قبل التحسين/الصور/about_us-.png" alt="من نحن" class="nav-icon"> من نحن</a>
+        <a href="contact.html" class="active"><img src="/قبل التحسين/الصور/phone-.png" alt="تواصل معنا" class="nav-icon"> تواصل معنا</a>
+    </nav>
+
+    <div class="container">
+        <h2>نموذج الطلب والاستفسار المباشر</h2>
+        <p>إذا كنت ترغب في شراء آلة معينة، أو الاستفسار عن باقات العروض والهدايا، يرجى تعبئة النموذج أدناه وسيقوم فريقنا الموسيقي بالتواصل معك في أقرب وقت داخل الأردن.</p>
+        
+        <form class="contact-form" action="#" method="POST" onsubmit="alert('تم استلام طلبك بنجاح! '); return false;">
+            
+            <div class="form-group">
+                <label for="name">الاسم الكامل:</label>
+                <input type="text" id="name" name="name" placeholder="أدخل اسمك هنا" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">البريد الإلكتروني:</label>
+                <input type="email" id="email" name="email" placeholder="@.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="subject">سبب التواصل / نوع الطلب:</label>
+                <select id="subject" name="subject" required>
+                    <option value="">-- اختر من القائمة --</option>
+                    <option value="عود شرقي">طلب: عود شرقي فاخر</option>
+                    <option value="جيتار كلاسيك">طلب: جيتار كلاسيك احترافي</option>
+                    <option value="بيانو ديجيتال">طلب: بيانو ديجيتال متطور</option>
+                    <option value="قسم الهدايا">استفسار عن قسم الهدايا والكوبونات</option>
+                    <option value="العروض الخاصة">حجز عرض من العروض الحصرية</option>
+                    <option value="أخرى">استفسار عام آخر</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">تفاصيل رسالتك أو عنوان التوصيل:</label>
+                <textarea id="message" name="message" placeholder="اكتب تفاصيل طلبك أو استفسارك هنا..." required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">إرسال الطلب الآن</button>
+
+        </form>
+    </div>
+
+    <footer>
+        <p>جميع الحقوق محفوظة © متجر موسيقاتي لبيع الآلات الموسيقية 2026</p>
+    </footer>
+
+</body>
+</html>

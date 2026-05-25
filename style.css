@@ -1,0 +1,285 @@
+/* 1. الإعدادات العامة للموقع والخطوط */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #faf7f7;
+    color: #222;
+    transition: background 0.3s, color 0.3s; /* حركة ناعمة عند التحول للوضع الداكن */
+}
+
+/* 2. تصميم الهيدر (الرأس) */
+header {
+    background-color: #6b1222; /* لون برجندي فخم */
+    color: #ffffff;
+    padding: 25px 20px;
+    text-align: center;
+    border-bottom: 3px solid #4a0b16;
+}
+
+header h1 { margin: 0; font-size: 28px; }
+header p { margin: 5px 0 0 0; font-size: 15px; opacity: 0.9; }
+
+/* 3. شريط التحكم والميزات المضافة (الوضع الداكن وتكبير الخط) */
+/* وضعنا هذا الشريط أعلى المنيو ليوفر وصولاً سهلاً لذوي الاحتياجات الخاصة وكبار السن */
+.accessibility-bar {
+    background-color: #f0e4e6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 5%;
+    font-size: 13px;
+    border-bottom: 1px solid #ddd;
+}
+/* تنسيق أزرار التحكم في إمكانية الوصول */
+.accessibility-bar .btn-group button {
+    background-color: white;
+    color: #6b1222;
+    border: 1px solid #6b1222;
+    padding: 5px 12px;
+    margin-right: 5px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+.accessibility-bar .btn-group button:hover {
+    background-color: #6b1222;
+    color: white;
+}
+.accessibility-bar .btn-group a:hover {
+    background-color: #6b1222;
+    color: white;
+}
+
+/* 4. شريط التنقل (المنيو) الموحد مع الأيقونات */
+nav {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+    border-bottom: 2px solid #6b1222;
+}
+nav a {
+    color: #6b1222;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 15px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+nav a:hover, nav a.active {
+    background-color: #6b1222;
+    color: #ffffff;
+}
+.nav-icon {
+    width: 26px;
+    height: 26px;
+    margin-left: 8px;
+    border-radius: 4px;
+}
+
+/* 5. صندوق المحتوى الرئيسي */
+.container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+}
+
+/* 6. تنسيق الفيديو الترويجي */
+.video-section {
+    margin-top: 40px;
+    text-align: center;
+    padding: 20px;
+    background-color: #fcf8f8;
+    border-radius: 6px;
+    border: 1px solid #f0e4e6;
+}
+.promo-video {
+    width: 100%;
+    max-width: 640px;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    border: 2px solid #6b1222;
+}
+.video-caption { font-size: 13px; color: #666; font-style: italic; margin-top: 10px; }
+
+/* 7. تنسيق الفوتر (التذييل) */
+footer {
+    background-color: #6b1222;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 13px;
+}
+
+/* ====================================================
+8. الأكواد الخاصة بالتحسينات المطلوبة (الوضع الداكن وتكبير الخط)
+==================================================== */
+
+/* كود محاكاة الوضع الداكن الفخم باستخدام الـ CSS المستهدف */
+/* عندما ينتقل المستخدم لصفحة مخصصة للوضع الداكن يتم تفعيل هذه التنسيقات تلقائياً */
+.dark-mode-active {
+    background-color: #121212 !important; /* خلفية سوداء مريحة للعين ليلاً */
+    color: #ffffff !important; /* نصوص بيضاء ناعمة */
+}
+.dark-mode-active .container {
+    background-color: #1e1e1e !important; /* صندوق محتوى داكن */
+    border: 1px solid #333;
+    color: #e0e0e0 !important;
+}
+.dark-mode-active nav {
+    background-color: #1e1e1e !important; /* شريط تنقل متناسق مع الوضع الداكن */
+    border-bottom: 2px solid #6b1222;
+}
+.dark-mode-active nav a {
+    color: #6b1222 !important; /* نصوص ذهبية فخمة على الخلفية الداكنة */
+}
+.dark-mode-active nav a:hover, .dark-mode-active nav a.active {
+    background-color: #6b1222 !important;
+    color: #121212 !important;
+}
+.dark-mode-active .accessibility-bar {
+    background-color: #2d2d2d !important;
+    color: #fff;
+    border-bottom: 1px solid #444;
+}
+
+/* كود محاكاة تكبير الخط (إمكانية الوصول) */
+.large-text-active .container p, 
+.large-text-active .container li, 
+.large-text-active .container label {
+    font-size: 20px !important; /* تكبير نصوص المحتوى لتسهيل القراءة لكبار السن وضعاف البصر */
+    line-height: 1.8;
+}
+.large-text-active .container h2 {
+    font-size: 32px !important;
+}
+
+/* 9. تحسين شكل نموذج الاتصال والتأكيد المباشر */
+.contact-form { max-width: 500px; margin: 20px auto; display: flex; flex-direction: column; gap: 15px; }
+.form-group { display: flex; flex-direction: column; gap: 5px; text-align: right; }
+.form-group label { font-weight: bold; color: #6b1222; }
+.form-group input, .form-group select, .form-group textarea {
+    padding: 12px; border: 1px solid #ffffff; border-radius: 6px; font-family: inherit; font-size: 14px;
+}
+.submit-btn {
+    background-color: #6b1222; color: white; border: none; padding: 12px; border-radius: 6px;
+    font-size: 16px; font-weight: bold; cursor: pointer; transition: background 0.3s;
+}
+.submit-btn:hover { background-color: #4a0b16; }
+
+/* تنسيق رسالة النجاح المحسنة والمدمجة داخل الصفحة للنموذج */
+.success-message {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 15px;
+    border-radius: 6px;
+    border: 1px solid #c3e6cb;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+/* --- تعديلات ألوان النصوص في الوضع الداكن --- */
+
+/* تغيير لون النص الأساسي في كامل الصفحة */
+body.dark-mode-active {
+    background-color: #1a1a1a !important; /* لون خلفية أسود مريح للعين */
+    color: #f8f9fa !important; /* لون نص سكري فاتح جداً */
+}
+
+/* --- تعديلات ألوان النصوص في الوضع الداكن --- */
+
+/* تغيير خلفية الصفحة (المحتوى فقط) للون داكن مريح، مع الحفاظ على ألوان الهيدر والفوتر الأصلية */
+body.dark-mode-active {
+    background-color: #1a1a1a !important; 
+    color: #f8f9fa !important; 
+}
+
+/* إجبار العناوين والفقرات داخل المحتوى على أخذ اللون الفاتح ليظهر بوضوح */
+body.dark-mode-active h1, 
+body.dark-mode-active h2, 
+body.dark-mode-active h3, 
+body.dark-mode-active p,
+body.dark-mode-active span,
+body.dark-mode-active label {
+    color: #f8f9fa !important;
+}
+
+/* توضيح نصوص الروابط إذا لزم الأمر */
+body.dark-mode-active nav a {
+    color: #ffffff !important;
+}
+/* --- حماية الأيقونات من اللون الأحمر الغامق --- */
+nav a .nav-icon {
+    background-color: #ffffff !important; /* خلفية بيضاء نقية تحمي الأيقونة من اللون الأحمر */
+    padding: 5px; /* مسافة داخلية صغيرة حول الأيقونة */
+    border-radius: 50%; /* تحويل الخلفية البيضاء لشكل دائري أنيق */
+    width: 20px; /* ضبط حجم الأيقونة الموحد */
+    height: 20px;
+    vertical-align: middle; /* موازاة الأيقونة مع الكلام على نفس الخط */
+    margin-left: 8px; /* مسافة بين الأيقونة والنص عشان ما يلزقوا ببعض */
+    display: inline-block;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* ظل خفيف جداً يبرز شكلها */
+}
+nav {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08); /* ظل خفيف لإبراز المنيو */
+    border-bottom: 2px solid #6b1222; /* خط سفلي برجندي ليربط التصميم */
+}
+
+/* تنسيق روابط التنقل */
+nav a {
+    color: #6b1222; /* النص باللون البرجندي ليطابق الأيقونات */
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 15px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: all 0.3s ease; /* حركة ناعمة عند التفاعل */
+}
+
+/* تأثير عند تمرير الماوس فوق الرابط أو عند الصفحة النشطة */
+nav a:hover, nav a.active {
+    background-color: #6b1222; /* تنعكس الألوان ليصبح الزر برجندي */
+    color: #ffffff; /* والنص أبيض */
+}
+
+/* تنسيق أيقونات شريط التنقل الخاصة بالمطور */
+.nav-icon {
+    width: 26px; /* حجم مثالي للأيقونات لتظهر بوضوح */
+    height: 26px;
+    margin-left: 8px; /* مسافة بين الأيقونة والنص */
+    border-radius: 4px; /* حواف ناعمة */
+}
+
+/* عند تمرير الماوس، نجعل الأيقونة تتناغم مع اللون الجديد (اختياري وجمالي) */
+nav a:hover .nav-icon, nav a.active .nav-icon {
+    background-color: #ffffff; /* تظل خلفيتها بيضاء لتبدو واضحة وسط الزر البرجندي */
+}
+/* --- تعديل خاص بفقرة ما الذي يميزنا في الوضع الداكن --- */
+body.dark-mode-active section p,
+body.dark-mode-active .distinct-section, 
+body.dark-mode-active .features-list,
+body.dark-mode-active section div {
+    color: #f8f9fa !important;
+}

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر موسيقاتي - العروض الخاصة</title>
+        <link rel="icon" href="/قبل التحسين/الصور/MOSIQATI.png">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* الحفاظ على الاتساق مع باقي صفحات عرض المنتجات */
+        .products-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+        .product-card {
+            border: 1px solid #ddd;
+            padding: 15px;
+            width: 220px;
+            text-align: center;
+            border-radius: 6px;
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+            position: relative; /* لإضافة شارة الخصم لاحقاً إذا لزم الأمر */
+        }
+        .product-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+        .product-card h3 {
+            color: #6b1222;
+            font-size: 18px;
+            margin: 10px 0;
+        }
+        /* تنسيق السعر القديم (مشطوب) والسعر الجديد لإبراز العرض */
+        .old-price {
+            text-decoration: line-through;
+            color: #999;
+            font-size: 14px;
+            margin-bottom: 2px;
+        }
+        .new-price {
+            font-weight: bold;
+            color: #28a745; /* لون أخضر ليدل على التوفير */
+            font-size: 18px;
+            margin-bottom: 15px;
+            margin-top: 0;
+        }
+        .order-link {
+            display: block;
+            background-color: #6b1222;
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .order-link:hover {
+            background-color: #4a0b16;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="accessibility-bar">
+        <span>أدوات الوصول والمظهر:</span>
+        <div class="btn-group">
+            <button onclick="document.body.classList.toggle('dark-mode-active')">التبديل للوضع الداكن/الفاتح 🌙</button>
+            
+            <button onclick="document.body.style.zoom='150%'">تكبير الخط +</button>
+            <button onclick="document.body.style.zoom='100%'">الحجم الطبيعي ↺</button>
+        </div>
+    </div>
+    <header>
+        <h1>متجر موسيقاتي (MOSIQATI)</h1>
+        <p>اغتنم أقوى التخفيضات والباقات الحصرية لفترة محدودة</p>
+    </header>
+
+    <nav>
+        <a href="index.html"><img src="/قبل التحسين/الصور/home.png" alt="الرئيسية" class="nav-icon"> الرئيسية</a>
+        <a href="shop.html"><img src="/قبل التحسين/الصور/shop.png" alt="المتجر" class="nav-icon"> المتجر</a>
+        <a href="gifts.html"><img src="/قبل التحسين/الصور/gifts-.png" alt="الهدايا" class="nav-icon"> الهدايا</a>
+        <a href="offers.html" class="active"><img src="/قبل التحسين/الصور/ofers.png" alt="العروض" class="nav-icon"> العروض الخاصة</a>
+        <a href="about.html"><img src="/قبل التحسين/الصور/about_us-.png" alt="من نحن" class="nav-icon"> من نحن</a>
+        <a href="contact.html"><img src="/قبل التحسين/الصور/phone-.png" alt="تواصل معنا" class="nav-icon"> تواصل معنا</a>
+    </nav>
+
+    <div class="container">
+        <h2>عروضنا الحالية</h2>
+        <p>وفر أكثر مع باقاتنا المجهزة بعناية والتخفيضات الحصرية على الآلات المفضلة لديك.</p>
+        
+        <div class="products-grid">
+            
+            <div class="product-card">
+                <img src="/قبل التحسين/الصور/عود بخصومات.jfif" alt="عود شرقي مخفض">
+                <h3>تخفيض: عود شرقي</h3>
+                                <p style="font-size: 12px; color: #666; margin-top: -5px;">عود شرقي فاخر</p>
+                <p class="old-price">250 دينار</p>
+                <p class="new-price">210 دينار</p>
+                <a href="contact.html" class="order-link">احجز العرض</a>
+            </div>
+
+            <div class="product-card">
+                <img src="/قبل التحسين/الصور/جيتار خصومات.jfif" alt="باقة الجيتار">
+                <h3>باقة الجيتار للمبتدئين</h3>
+                <p style="font-size: 12px; color: #666; margin-top: -5px;">جيتار كلاسيك + حقيبة + أوتار إضافية</p>
+                <p class="old-price">115 دينار</p>
+                <p class="new-price">95 دينار</p>
+                <a href="contact.html" class="order-link">احجز العرض</a>
+            </div>
+
+            <div class="product-card">
+                <img src="/قبل التحسين/الصور/بيانو خصومات.jfif" alt="باقة البيانو">
+                <h3>باقة الاستوديو الشاملة</h3>
+                <p style="font-size: 12px; color: #666; margin-top: -5px;">بيانو ديجيتال + حامل + سماعات</p>
+                <p class="old-price">500 دينار</p>
+                <p class="new-price">430 دينار</p>
+                <a href="contact.html" class="order-link">احجز العرض</a>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>جميع الحقوق محفوظة © متجر موسيقاتي لبيع الآلات الموسيقية 2026</p>
+    </footer>
+
+</body>
+</html>
